@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slop Bowls | The Crusty Crab</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">&#x1F980;</span>
+        <span class="logo-text">The Crusty Crab</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#order" class="nav-link btn-nav">Order Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <p class="hero-tagline">Now Serving at The Crusty Crab</p>
+      <h1 class="hero-title">Slop Bowls</h1>
+      <p class="hero-sub">Heaping portions of mystery, flavor, and pure underwater comfort. Every bowl is a surprise — and that's the best part.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">See the Menu</a>
+        <a href="#order" class="btn btn-outline">Order Now</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>&#x25BE;</span>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <h2 class="section-title">The Slop Bowl Menu</h2>
+      <p class="section-subtitle">Every bowl is hand-slopped with love by our finest fry cook.</p>
+
+      <div class="menu-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="classic">Classics</button>
+        <button class="filter-btn" data-filter="premium">Premium</button>
+        <button class="filter-btn" data-filter="spicy">Spicy</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+
+        <div class="menu-card" data-category="classic">
+          <div class="card-image" style="--hue: 35;">
+            <span class="card-emoji">&#x1F372;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Original Slop</h3>
+              <span class="price">$4.99</span>
+            </div>
+            <p>The OG. A generous heap of our signature mystery blend, topped with kelp shavings.</p>
+            <div class="card-tags"><span class="tag classic">Classic</span></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="premium">
+          <div class="card-image" style="--hue: 140;">
+            <span class="card-emoji">&#x1F35C;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Deluxe Slop</h3>
+              <span class="price">$7.49</span>
+            </div>
+            <p>Premium chunks of questionable origin swimming in a rich, velvety broth.</p>
+            <div class="card-tags"><span class="tag premium">Premium</span></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="spicy">
+          <div class="card-image" style="--hue: 0;">
+            <span class="card-emoji">&#x1F336;&#xFE0F;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Volcanic Slop</h3>
+              <span class="price">$6.99</span>
+            </div>
+            <p>Infused with hydrothermal vent chili. Not for the faint of tentacle.</p>
+            <div class="card-tags"><span class="tag spicy">Spicy</span></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="classic">
+          <div class="card-image" style="--hue: 200;">
+            <span class="card-emoji">&#x1F35B;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Barnacle Bits Bowl</h3>
+              <span class="price">$5.49</span>
+            </div>
+            <p>Crunchy barnacle bits over a warm slop base with seaweed drizzle.</p>
+            <div class="card-tags"><span class="tag classic">Classic</span></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="premium">
+          <div class="card-image" style="--hue: 280;">
+            <span class="card-emoji">&#x1F950;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Captain's Reserve</h3>
+              <span class="price">$9.99</span>
+            </div>
+            <p>Mr. Krabs' personal recipe. Gold-flaked slop with truffle-adjacent seasoning.</p>
+            <div class="card-tags"><span class="tag premium">Premium</span></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="spicy">
+          <div class="card-image" style="--hue: 20;">
+            <span class="card-emoji">&#x1F525;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Squidward's Regret</h3>
+              <span class="price">$6.49</span>
+            </div>
+            <p>So spicy it'll make your nose fall off. Twice. Squidward tested, Squidward wept.</p>
+            <div class="card-tags"><span class="tag spicy">Spicy</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <div class="about-image-inner">
+          <span class="about-emoji">&#x1F9D1;&#x200D;&#x1F373;</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <h2 class="section-title left">Crafted Under the Sea</h2>
+        <p>At The Crusty Crab, we believe nobody should go hungry — and nobody should know exactly what they're eating. Our slop bowls are a celebrated tradition, lovingly prepared by SpongeBob SquarePants himself.</p>
+        <p>Every bowl uses only the freshest ingredients sourced from the murky depths of Bikini Bottom. Whether it's kelp, barnacles, or "other," we guarantee a flavor experience you won't soon forget (no matter how hard you try).</p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-number" data-target="10000">0</span>
+            <span class="stat-label">Bowls Served</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="47">0</span>
+            <span class="stat-label">Secret Ingredients</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="1">0</span>
+            <span class="stat-label">Health Violations</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews-section" id="reviews">
+    <div class="container">
+      <h2 class="section-title">What Bikini Bottom Says</h2>
+      <p class="section-subtitle">Real reviews from real underwater residents.</p>
+
+      <div class="reviews-carousel" id="reviewsCarousel">
+        <div class="review-card active">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">"I'm ready, I'm ready, I'm ready to eat another bowl! Best thing I've ever made — I mean, tasted!"</p>
+          <div class="reviewer">
+            <span class="reviewer-avatar">&#x1F9FD;</span>
+            <div>
+              <strong>SpongeBob SquarePants</strong>
+              <span class="reviewer-role">Fry Cook & Bowl Architect</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">&#9733;&#9733;&#9734;&#9734;&#9734;</div>
+          <p class="review-text">"Absolutely revolting. The texture is wrong, the color is wrong, my life is wrong. I'll have another."</p>
+          <div class="reviewer">
+            <span class="reviewer-avatar">&#x1F419;</span>
+            <div>
+              <strong>Squidward Tentacles</strong>
+              <span class="reviewer-role">Reluctant Cashier</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="review-text">"The profit margins on slop are *chef's kiss*. I mean — the FLAVOR is *chef's kiss*. Buy more."</p>
+          <div class="reviewer">
+            <span class="reviewer-avatar">&#x1F980;</span>
+            <div>
+              <strong>Eugene Krabs</strong>
+              <span class="reviewer-role">Owner & Treasurer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+          <p class="review-text">"Duhhh... I like the warm part. And the chunky part. And the part where I eat it. Can I have more?"</p>
+          <div class="reviewer">
+            <span class="reviewer-avatar">&#x2B50;</span>
+            <div>
+              <strong>Patrick Star</strong>
+              <span class="reviewer-role">Professional Customer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="prevReview" aria-label="Previous review">&#x276E;</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+        <button class="carousel-btn" id="nextReview" aria-label="Next review">&#x276F;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER CTA -->
+  <section class="section order-section" id="order">
+    <div class="container">
+      <div class="order-card">
+        <h2>Ready to Get Slopped?</h2>
+        <p>Place your order now and get a heaping bowl of mystery delivered straight to your rock, pineapple, or moai head.</p>
+        <form class="order-form" id="orderForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="e.g. Patrick Star" required />
+            </div>
+            <div class="form-group">
+              <label for="bowl">Choose Your Bowl</label>
+              <select id="bowl" required>
+                <option value="">Select a bowl...</option>
+                <option value="original">Original Slop — $4.99</option>
+                <option value="deluxe">Deluxe Slop — $7.49</option>
+                <option value="volcanic">Volcanic Slop — $6.99</option>
+                <option value="barnacle">Barnacle Bits Bowl — $5.49</option>
+                <option value="captain">Captain's Reserve — $9.99</option>
+                <option value="squidward">Squidward's Regret — $6.49</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="address">Delivery Address</label>
+              <input type="text" id="address" placeholder="e.g. 124 Conch St, Bikini Bottom" required />
+            </div>
+            <div class="form-group">
+              <label for="qty">Quantity</label>
+              <input type="number" id="qty" min="1" max="99" value="1" required />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">Place Order</button>
+        </form>
+        <div class="order-success hidden" id="orderSuccess">
+          <span class="success-icon">&#x2705;</span>
+          <h3>Order Placed!</h3>
+          <p id="orderMessage"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">&#x1F980;</span>
+        <span class="logo-text">The Crusty Crab</span>
+        <p class="footer-tagline">Serving Bikini Bottom since... well, forever.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#order">Order</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 The Crusty Crab. All rights reserved. No refunds. Seriously.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
